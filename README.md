@@ -8,7 +8,7 @@
 
 ### About Me
 
-https://portfolio.kerzhartem.netcraze.pro/
+[![View portfolio](./profile/portfolio.svg)](https://portfolio.kerzhartem.netcraze.pro/)
 
 - 🧱 Frontend: responsive layout from Figma mockups — HTML, CSS, Sass, BEM
 - ⚙️ Learning JavaScript now, then TypeScript and React
